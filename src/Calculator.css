@@ -1,0 +1,12 @@
+button{
+    cursor: pointer;
+    width: 80px;
+    height: 80px;
+    margin: 5px;
+    font-size: 25px;
+}
+.reset{
+    background-color: red;
+    color: white;
+    width: 90px;
+}
